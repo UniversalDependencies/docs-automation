@@ -317,7 +317,8 @@ ar--1000--tr
 ar--2--he
 he--2--aii
 he----hbo
-he--2--ti
+he--2--tig
+tig----ti
 ti----am
 ar--2--aii
 aii----akk

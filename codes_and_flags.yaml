@@ -1745,6 +1745,13 @@ Thai:
   family: Tai-Kadai
   genus: Kam-Tai
   scripts: [Thai]
+Tigre:
+  flag: ER
+  lcode: tig
+  iso3: tig
+  family: Afro-Asiatic
+  genus: Semitic
+  scripts: [Ethi]
 Tigrinya:
   flag: ER
   lcode: ti
