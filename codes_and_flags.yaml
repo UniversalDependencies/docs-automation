@@ -210,6 +210,13 @@ Bokota:
   family: Chibchan
   genus: Guaymiic
   scripts: [Latn]
+Bodo:
+  flag: IN
+  lcode: brx
+  iso3: brx
+  family: Sino-Tibetan
+  genus: Brahmaputran
+  scripts: [Deva]
 Bonan:
   flag: CN
   lcode: peh
