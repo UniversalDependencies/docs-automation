@@ -1385,6 +1385,7 @@
 },
 "oge": {
 "არის": {"functions": [{"function": "cop.AUX", "rule": "combination of the copula and a nonverbal predicate", "deficient": "used in present, past and subjunctive", "example": "კაცი[არს]; კაცი[იყო]; კაცი[იყოს]", "exampleen": "He is a man; He was a man; That he be a man", "comment": ""}], "status": "documented", "lastchanged": "2026-04-17-22-15-48", "lastchanger": "ILobzhanidze"},
+"ქმნა": {"functions": [{"function": "Voice=Pass", "rule": "Combination of the auxiliary and a passive participle of the main verb", "deficient": "", "example": "დაწერილ [იქმნა]", "exampleen": "It was written", "comment": "Used as an auxiliary in periphrastic passive constructions. When used as an independent lexical verb meaning 'become' or 'come into being', it is tagged VERB."}], "status": "documented", "lastchanged": "2027-01-02-17-24-40", "lastchanger": "ILobzhanidze"},
 "ყოფა": {"functions": [{"function": "cop.AUX", "rule": "combination of the copula and a nonverbal predicate", "deficient": "Verbal noun of the copular verb", "example": "კაცი [არს]; კაცი [იყო]; კაცი [იყოს]", "exampleen": "He is a man; He was a man; That he be a man", "comment": "Verbal noun of the copula არს (არის)"}], "status": "documented", "lastchanged": "2026-04-19-23-11-00", "lastchanger": "ILobzhanidze"}
 },
 "ojp": {
